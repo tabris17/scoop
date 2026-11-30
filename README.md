@@ -19,6 +19,7 @@ scoop install tabris17/<app-name>
 | App | Description | Homepage |
 | --- | --- | --- |
 | `agent-browser` | Browser automation CLI for AI agents. Includes the bundled `skills` docs compared with the official manifest. | https://agent-browser.dev |
+| `arke` | A fast, beautiful file explorer for Windows that never makes you wait | https://github.com/Koimsurai/Arke |
 | `frankenphp` | Modern PHP app server | https://frankenphp.dev |
 | `lazycli` | Natural Language to Shell Command via LLM | https://github.com/tabris17/lazycli |
 | `mago` | Toolchain for PHP code quality and developer tooling | http://mago.carthage.software |
@@ -30,6 +31,7 @@ scoop install tabris17/<app-name>
 
 ```powershell
 scoop install tabris17/agent-browser
+scoop install arke
 scoop install frankenphp
 scoop install lazycli
 scoop install mago
