@@ -1,16 +1,17 @@
 {
-    "version": "2025.1.15",
+    "version": "3.3.2",
     "description": "High-performance PHP application server, process manager written in Go and powered with plugins",
     "homepage": "https://roadrunner.dev",
     "license": "MIT",
-    "url": "https://github.com/roadrunner-server/roadrunner/releases/latest/download/roadrunner-2025.1.15-windows-amd64.zip",
-    "hash": "7d4d0461b7ed17a405a40121f0f19d7d413ea8fec724b6d23f56a5ff2993b42d",
+    "url": "https://github.com/roadrunner-server/roadrunner/releases/download/v3.3.2/roadrunner-3.3.2-windows-amd64.zip",
+    "hash": "816fa1de85ed31e9b601e04c2f77706cd957dbae4c51f6df3215ee28507336f4",
     "bin": "rr.exe",
-    "extract_dir": "roadrunner-2025.1.15-windows-amd64",
+    "extract_dir": "roadrunner-3.3.2-windows-amd64",
     "checkver": {
         "github": "https://github.com/roadrunner-server/roadrunner"
     },
     "autoupdate": {
-        "url": "https://github.com/php/frankenphp/releases/latest/download/v$version/roadrunner-$version-windows-amd64.zip"
+        "url": "https://github.com/roadrunner-server/roadrunner/releases/download/v$version/roadrunner-$version-windows-amd64.zip",
+        "extract_dir": "roadrunner-$version-windows-amd64"
     }
 }
