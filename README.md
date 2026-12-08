@@ -23,6 +23,7 @@ scoop install tabris17/<app-name>
 | `frankenphp` | Modern PHP app server | https://frankenphp.dev |
 | `lazycli` | Natural Language to Shell Command via LLM | https://github.com/tabris17/lazycli |
 | `mago` | Toolchain for PHP code quality and developer tooling | http://mago.carthage.software |
+| `misterdownloadmanager` | Open-source, clean-room download manager written in pure Rust | https://github.com/anefzaoui/misterdownloadmanager |
 | `roadrunner` | High-performance PHP application server and process manager | https://roadrunner.dev |
 | `traynard` | Windows desktop utility for minimizing app windows to the system tray | https://github.com/tabris17/traynard |
 | `ttsg` | Tiny Windows desktop countdown app to remind you when it's time to clock out | https://github.com/tabris17/TTSG |
@@ -35,6 +36,7 @@ scoop install arke
 scoop install frankenphp
 scoop install lazycli
 scoop install mago
+scoop install misterdownloadmanager
 scoop install roadrunner
 scoop install traynard
 scoop install ttsg
