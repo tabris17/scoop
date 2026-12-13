@@ -1,11 +1,11 @@
 {
-    "version": "1.65.1",
+    "version": "1.66.2",
     "description": "Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code",
     "homepage": "http://mago.carthage.software",
     "license": "MIT",
-    "url": "https://github.com/carthage-software/mago/releases/download/1.65.1/mago-1.65.1-x86_64-pc-windows-msvc.zip",
-    "hash": "3b1a50ec77712ab7e0a496482a195f3610a143f11fa63dc37f3cae5cd2d6d30f",
-    "extract_dir": "mago-1.65.1-x86_64-pc-windows-msvc",
+    "url": "https://github.com/carthage-software/mago/releases/download/1.66.2/mago-1.66.2-x86_64-pc-windows-msvc.zip",
+    "hash": "04bdaaf536efb2e1da467f3542cd6b89dfba270efd5ec113ae8160b866b822c2",
+    "extract_dir": "mago-1.66.2-x86_64-pc-windows-msvc",
     "bin": "mago.exe",
     "checkver": {
         "github": "https://github.com/carthage-software/mago"
