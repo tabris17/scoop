@@ -26,6 +26,7 @@ scoop install tabris17/<app-name>
 | `mago` | Toolchain for PHP code quality and developer tooling | http://mago.carthage.software |
 | `misterdownloadmanager` | Open-source, clean-room download manager written in pure Rust | https://github.com/anefzaoui/misterdownloadmanager |
 | `roadrunner` | High-performance PHP application server and process manager | https://roadrunner.dev |
+| `rustyfiles` | A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews | https://rustyfiles.com |
 | `traynard` | Windows desktop utility for minimizing app windows to the system tray | https://github.com/tabris17/traynard |
 | `ttsg` | Tiny Windows desktop countdown app to remind you when it's time to clock out | https://github.com/tabris17/TTSG |
 
@@ -40,6 +41,7 @@ scoop install lazycli
 scoop install mago
 scoop install misterdownloadmanager
 scoop install roadrunner
+scoop install rustyfiles
 scoop install traynard
 scoop install ttsg
 ```
