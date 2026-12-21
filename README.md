@@ -28,6 +28,7 @@ scoop install tabris17/<app-name>
 | `rustyfiles` | A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews | https://rustyfiles.com |
 | `traynard` | Windows desktop utility for minimizing app windows to the system tray | https://github.com/tabris17/traynard |
 | `ttsg` | Tiny Windows desktop countdown app to remind you when it's time to clock out | https://github.com/tabris17/TTSG |
+| `tuios` | A modern terminal multiplexer and window manager built with Go | https://tuios.dev |
 
 ## Example installs
 
@@ -42,6 +43,7 @@ scoop install roadrunner
 scoop install rustyfiles
 scoop install traynard
 scoop install ttsg
+scoop install tuios
 ```
 
 ## Repository
