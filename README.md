@@ -30,6 +30,7 @@ scoop install tabris17/<app-name>
 | `traynard` | Windows desktop utility for minimizing app windows to the system tray | https://github.com/tabris17/traynard |
 | `ttsg` | Tiny Windows desktop countdown app to remind you when it's time to clock out | https://github.com/tabris17/TTSG |
 | `tuios` | A modern terminal multiplexer and window manager built with Go | https://tuios.dev |
+| `winrust-np` | Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner | https://github.com/HuhDept/WinRust |
 
 ## Example installs
 
@@ -46,6 +47,7 @@ scoop install rustyfiles
 scoop install traynard
 scoop install ttsg
 scoop install tuios
+scoop install winrust-np
 ```
 
 ## Repository
