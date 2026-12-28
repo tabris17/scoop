@@ -21,6 +21,7 @@ scoop install tabris17/<app-name>
 | `agent-browser` | Browser automation CLI for AI agents. Includes the bundled `skills` docs compared with the official manifest. | https://agent-browser.dev |
 | `argus` | A modern task manager for Windows, built with Rust and GPUI Kit | https://argustask.com |
 | `arke` | A fast, beautiful file explorer for Windows that never makes you wait | https://github.com/Koimsurai/Arke |
+| `davish` | A desktop for your Linux servers | https://davish.app |
 | `flectar-mail` | Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle | https://flectar.com/mail/ |
 | `frankenphp` | Modern PHP app server | https://frankenphp.dev |
 | `lazycli` | Natural Language to Shell Command via LLM | https://github.com/tabris17/lazycli |

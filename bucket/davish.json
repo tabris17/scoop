@@ -1,0 +1,20 @@
+{
+    "version": "1.19.0",
+    "description": "A desktop for your Linux servers",
+    "homepage": "https://davish.app",
+    "license": "GPL-3.0",
+    "url": "https://github.com/2hjaito/davish/releases/download/v1.19.0/Davish-v1.19.0-windows-amd64.zip",
+    "hash": "0a7a5ae1c6823ac1d0eceedb7d7c2e781a0a1bb8fa3a479f040008dc2a6fd5c5",
+    "shortcuts": [
+        [
+            "Davish.exe",
+            "Davish"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/2hjaito/davish"
+    },
+    "autoupdate": {
+        "url": "https://github.com/2hjaito/davish/releases/download/v$version/Davish-v$version-windows-amd64.zip"
+    }
+}
