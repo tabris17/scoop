@@ -1,0 +1,21 @@
+{
+    "version": "1.4.4",
+    "description": "The fast, beautiful, open-source download manager for Windows, macOS and Linux",
+    "homepage": "https://prismdl.site",
+    "license": "MIT",
+    "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.4/Prism-1.4.4-windows-x64-portable.zip",
+    "hash": "fd1c4c988f1b1ea613b8373083084cc5710427bf12d0d0bceafedc6096c8b9fc",
+    "shortcuts": [
+        [
+            "prism.exe",
+            "Prism"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "github": "https://github.com/FortoGraphy/prism-download-manager"
+    },
+    "autoupdate": {
+        "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v$version/Prism-$version-windows-x64-portable.zip"
+    }
+}
