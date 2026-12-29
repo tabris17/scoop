@@ -26,7 +26,7 @@ scoop install tabris17/<app-name>
 | `frankenphp` | Modern PHP app server | https://frankenphp.dev |
 | `lazycli` | Natural Language to Shell Command via LLM | https://github.com/tabris17/lazycli |
 | `mago` | Toolchain for PHP code quality and developer tooling | http://mago.carthage.software |
-| `prism-download-manager` | The fast, beautiful, open-source download manager for Windows, macOS and Linux | https://prismdl.site |
+| `prism` | The fast, beautiful, open-source download manager for Windows, macOS and Linux | https://prismdl.site |
 | `roadrunner` | High-performance PHP application server and process manager | https://roadrunner.dev |
 | `rustyfiles` | A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews | https://rustyfiles.com |
 | `traynard` | Windows desktop utility for minimizing app windows to the system tray | https://github.com/tabris17/traynard |
@@ -45,7 +45,7 @@ scoop install flectar-mail
 scoop install frankenphp
 scoop install lazycli
 scoop install mago
-scoop install prism-download-manager
+scoop install prism
 scoop install roadrunner
 scoop install rustyfiles
 scoop install traynard
